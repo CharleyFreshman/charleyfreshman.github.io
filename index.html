@@ -56,6 +56,22 @@
                             <span class="lang-en hidden">CV</span>
                         </a>
                     </div>
+                    <div class="play-cards">
+                        <a href="https://charleyfreshman.github.io/LifeGame/" target="_blank" class="play-card play-card-life" title="点击体验 LifeGame">
+                            <span class="play-badge lang-zh">🎮 立即游玩</span>
+                            <span class="play-badge lang-en hidden">🎮 Play Now</span>
+                            <strong>LifeGame · 人生如戏</strong>
+                            <em class="lang-zh">原生 JS 竞技模拟 · 18 属性 × 模拟人生决策</em>
+                            <em class="lang-en hidden">Vanilla JS Competitive Life Simulator · 18 Attributes × 153 Synergies</em>
+                        </a>
+                        <a href="https://charleyfreshman.github.io/Expedition/" target="_blank" class="play-card play-card-maho" title="点击体验 MAHO TRACE">
+                            <span class="play-badge lang-zh">🎮 立即游玩</span>
+                            <span class="play-badge lang-en hidden">🎮 Play Now</span>
+                            <strong>MAHO TRACE · 魔法轨迹</strong>
+                            <em class="lang-zh">Canvas 2D 战斗 + 手势施法 · 数值机制规则 Agent</em>
+                            <em class="lang-en hidden">Canvas 2D Combat + Gesture Casting · Q-table / PPO Auto Agent</em>
+                        </a>
+                    </div>
                 </div>
             </div>
             <div class="about-content">
@@ -81,8 +97,12 @@
                 </div>
                 <div class="experience-role lang-zh">独立开发者</div>
                 <div class="experience-role lang-en hidden">Independent Developer</div>
-                <div class="experience-desc lang-zh">原生 HTML / CSS / JavaScript 竞技模拟游戏，无第三方依赖：18 项属性与 153 组固定协同系数、六类玩家社会关系（零和竞争 / 协作互补）、三档 NPC 决策难度与双人对战、寿命与排名模型；支持指定种子复现实验与浏览器本地存档。</div>
-                <div class="experience-desc lang-en hidden">Competitive simulation game in vanilla HTML/CSS/JavaScript with zero dependencies: 18 attributes and 153 fixed synergy pairs, six player-to-player relations (zero-sum competition / cooperation), three NPC difficulty tiers plus local 2-player mode, lifespan and ranking models; seed-reproducible experiments with browser localStorage.</div>
+                <div class="experience-desc lang-zh">原生 HTML / CSS / JavaScript 竞技模拟游戏，零依赖：18 项属性与 153 组固定协同系数、六类玩家社会关系（强竞争 0.33% / 协作互补 / 独立）、三档 NPC 决策难度 + 双人对战、寿命与排名模型；支持指定种子复现实验与 localStorage 存档。高/中/低 NPC 两两对拍各 400 局，胜率约 72%/92%。</div>
+                <div class="experience-desc lang-en hidden">Competitive simulation in vanilla HTML/CSS/JS with zero dependencies: 18 attributes and 153 fixed synergy pairs, six social relations (strong-competition 0.33% / cooperation / complement / independent), three NPC tiers + local 2-player, lifespan and ranking model; seed-reproducible experiments, localStorage save. Head-to-head 400-run win rates: High 72% vs Mid, Mid 72% vs Low, High 92% vs Low.</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/LifeGame" target="_blank"><i class="fab fa-github"></i> Code</a>
+                    <a href="https://charleyfreshman.github.io/LifeGame/" target="_blank"><i class="fas fa-play-circle"></i> Live</a>
+                </div>
             </div>
 
             <div class="experience-item">
@@ -93,8 +113,12 @@
                 </div>
                 <div class="experience-role lang-zh">独立开发者</div>
                 <div class="experience-role lang-en hidden">Independent Developer</div>
-                <div class="experience-desc lang-zh">独立开发 2D 俯视角战斗游戏原型：元素材料 + 手势施法、多元素法术、敌人 AI、Boss 多阶段与成长系统，基于 HTML5 Canvas 集成 $1 Unistroke Gesture Recognizer，适配桌面与移动端。另开发游戏内自动操作 agent：规则战术层 + Q 表 / PPO 训练管线，固定口径 300 局评测调优。</div>
-                <div class="experience-desc lang-en hidden">Independently built a top-down 2D combat prototype: elemental resources + gesture-based spellcasting, multi-element spells, enemy AI, multi-phase bosses and progression, integrating the $1 Unistroke Gesture Recognizer on HTML5 Canvas with desktop and mobile support. Also built an in-game auto-play agent: rule-based tactics + Q-table / PPO training pipeline, tuned via 300-run evaluations under a fixed protocol.</div>
+                <div class="experience-desc lang-zh">2D 俯视角战斗原型：元素材料 + $1 Unistroke 手势施法、多元素法术、敌人 AI、Boss 多阶段成长，HTML5 Canvas 适配桌面/移动端。配套自动操作 Agent：规则战术层 + Q 表 / PPO 训练管线，固定口径 300 局评测调优。</div>
+                <div class="experience-desc lang-en hidden">Top-down 2D combat prototype: elemental resources + $1 Unistroke gesture casting, multi-element spells, enemy AI, multi-phase boss + progression, HTML5 Canvas with desktop/mobile support. In-game auto-play agent: rule-based tactics + Q-table / PPO pipeline, tuned via 300-run evaluations under fixed protocol.</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/Expedition" target="_blank"><i class="fab fa-github"></i> Code</a>
+                    <a href="https://charleyfreshman.github.io/Expedition/" target="_blank"><i class="fas fa-play-circle"></i> Live</a>
+                </div>
             </div>
 
            <div class="experience-item">
@@ -105,8 +129,27 @@
                 </div>
                 <div class="experience-role lang-zh">独立开发者</div>
                 <div class="experience-role lang-en hidden">Independent Developer</div>
-                <div class="experience-desc lang-zh">搭建 Retrieval → LLM Verification → Fallback 端到端流水线，实现文献/章节两级 IDF 检索、多模型 API 调用、并发执行、超时控制与失败回退。训练集审计中文献+章节检索准确率 77.6%，检索正确时 LLM 标签准确率 97–100%，端到端约 70–71%。</div>
-                <div class="experience-desc lang-en hidden">Built an end-to-end Retrieval → LLM Verification → Fallback pipeline with document/section-level IDF retrieval, multi-provider LLM APIs, concurrency, timeout control, and rule-based fallback. Achieved 77.6% document+section retrieval accuracy, 97–100% label accuracy when retrieval was correct, and ~70–71% end-to-end accuracy.</div>
+                <div class="experience-desc lang-zh">Retrieval → LLM Verification → Fallback 端到端流水线：文献/章节两级 IDF 检索、多平台 LLM 管线（NIM super-120b / OpenRouter ultra）、64 线程并发 + 超时 + pattern 回退。train 400 条合并：检索 78.5%、LLM 标签 92.7%（检索正确前提下）、端到端 72.8%。</div>
+                <div class="experience-desc lang-en hidden">End-to-end Retrieval → LLM Verification → Fallback pipeline: document/section-level IDF, multi-provider LLM pipeline (NIM super-120b / OpenRouter ultra), 64-thread concurrency + timeout + pattern fallback. Aggregated over 400 train samples: retrieval 78.5%, label accuracy 92.7% (conditional on correct retrieval), end-to-end 72.8%.</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title lang-zh">CPF-MBTI · 可解释性格预测</span>
+                    <span class="experience-title lang-en hidden">CPF-MBTI · Interpretable Personality Predictor</span>
+                    <span class="experience-date">Oct 2026 - Nov 2026</span>
+                </div>
+                <div class="experience-role lang-zh">独立开发者</div>
+                <div class="experience-role lang-en hidden">Independent Developer</div>
+                <div class="experience-desc lang-zh">以家庭经济/文化资本（CPF 理论）预测 MBTI 四维度的完整产品：Python + scikit-learn 训练流水线（嵌套 CV、置换检验、特征子集筛选）、FastAPI 后端、离线 JS 前端。核心结论：现有外部指标尚不具备可复现预测能力，唯一候选假设为「双亲 P/J × 经济文化子集」。</div>
+                <div class="experience-desc lang-en hidden">Full product predicting MBTI four dimensions from family economic/cultural capital (CPF theory): Python + scikit-learn training pipeline (nested CV, permutation test, feature subset selection), FastAPI backend, offline JS frontend. Main finding: current external indicators are not yet reproducible predictors; one candidate hypothesis is "parental P/J × economic-cultural subset".</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/CPF-MBTI" target="_blank"><i class="fab fa-github"></i> Code</a>
+                    <a href="https://charleyfreshman.github.io/CPF-MBTI/web/cpf.html" target="_blank"><i class="fas fa-play-circle"></i> Live</a>
+                </div>
             </div>
 
 
@@ -220,14 +263,18 @@
                     <span class="skill-tag">Python</span>
                     <span class="skill-tag">C++</span>
                     <span class="skill-tag">SQL</span>
-                    <span class="skill-tag">PyTorch</span>
-                    <span class="skill-tag">TensorFlow</span>
-                    <span class="skill-tag">LightGBM</span>
                     <span class="skill-tag">JavaScript</span>
                     <span class="skill-tag">HTML5 Canvas</span>
+                    <span class="skill-tag">PyTorch</span>
+                    <span class="skill-tag">TensorFlow</span>
+                    <span class="skill-tag">scikit-learn</span>
+                    <span class="skill-tag">LightGBM</span>
+                    <span class="skill-tag">Pandas / NumPy</span>
+                    <span class="skill-tag">FastAPI</span>
                     <span class="skill-tag">Docker</span>
                     <span class="skill-tag">LLM APIs</span>
                     <span class="skill-tag">RAG</span>
+                    <span class="skill-tag">强化学习 (Q-table / PPO)</span>
                 </div>
             </div>
         </div>
