@@ -89,15 +89,15 @@
                     <span class="experience-title lang-en hidden">MAHO Expedition — Gesture-based 2D Game Prototype</span>
                     <span class="experience-date">Sep 2026 - Present</span>
                 </div>
-                <p class="experience-desc lang-zh">俯视角战斗原型，难点在数值闭环：元素克制、材料经济与 Boss 换相互相牵制，每次出手都要做取舍。</p>
-                <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss phase shifts pull against each other, forcing a trade-off on every cast.</p>
+                <p class="experience-desc lang-zh">俯视角战斗原型，难点在数值闭环：元素克制、材料经济与 Boss 特性，每次出手都要做取舍。</p>
+                <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss characteristics pull against each other, forcing a trade-off on every cast.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>六个元素构成克制闭环（火→木→土→雷→冰→水→火），每种元素按手势分四档法术——直线单体、圆形范围、强化增益、史诗爆发，共 24 个法术各自独立定价与冷却；伤害倍率由克制关系决定，用对属性比多打一下重要。</li>
-                    <li>Boss 三阶段分别设定弱点、抗性、免疫，按生命阈值换相（如 60%、20%），末段进入双属性免疫 + 狂暴散射——一套连招打不完，玩家必须临场重排法术组合。</li>
+                    <li>集成 $1 Unistroke 实现零依赖手势识别，同一套逻辑同时覆盖鼠标与触屏，移动端不需要额外适配层。</li>
+                    <li>战斗循环（元素材料 → 组合法术 → 多阶段 Boss）与全部美术均由 Canvas 程序化绘制，点击即玩。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Six elements form a counter cycle (fire→wood→earth→thunder→ice→water→fire), with four gesture-gated spell tiers per element — single-target, area, buff, epic burst — 24 spells each with its own cost and cooldown. Damage multipliers follow the counter relation, so the right element beats more casts.</li>
-                    <li>Each boss has three phases with distinct weaknesses, resistances and immunities, switching at HP thresholds (e.g. 60%, 20%) and ending in dual-element immunity plus enraged scatter — no single combo survives, so the loadout must be re-planned mid-fight.</li>
+                    <li>Integrated the $1 Unistroke recognizer with zero dependencies — one code path serves both mouse and touch, so mobile needs no separate adaptation layer.</li>
+                    <li>Combat loop (elemental resource → combined spells → multi-phase bosses) and all visuals are procedurally drawn on Canvas, so the game opens instantly.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/Expedition" target="_blank"><i class="fab fa-github"></i> Code</a>
