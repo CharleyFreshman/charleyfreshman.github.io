@@ -154,12 +154,12 @@
                 <p class="experience-desc lang-zh">给定文献库，判定陈述真伪并定位到具体章节；评分为检索与判定双重要求。</p>
                 <p class="experience-desc lang-en hidden">Judges whether a claim holds against a paper corpus and cites the exact section; scoring requires both retrieval and verdict to be right.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定，而不是盲目换模型。</li>
-                    <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批，也不会重复消耗额度。</li>
+                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定。</li>
+                    <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the two-level IDF retrieval hit rate is only 78.5% (72.8% end-to-end) — so effort went into retrieval, not into swapping models.</li>
-                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure neither kills the run nor re-spends quota.</li>
+                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the two-level IDF retrieval hit rate is only 78.5% (72.8% end-to-end) — so effort went into retrieval.</li>
+                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure kills the run.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
