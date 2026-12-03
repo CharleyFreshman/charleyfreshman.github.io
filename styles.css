@@ -331,6 +331,19 @@ section:last-child {
     margin-bottom: 0.5rem;
 }
 
+.desc-bullets {
+    list-style: disc inside;
+    padding: 0;
+    margin: 0.3rem 0 0.4rem 0;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.desc-bullets li {
+    margin-bottom: 0.25rem;
+}
+
 /* Skills Section */
 .skills-grid {
     display: grid;
