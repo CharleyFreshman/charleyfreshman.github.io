@@ -501,8 +501,8 @@ footer {
 /* Experience with screenshot */
 .experience-item.has-shot {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 200px;
-    gap: 1.5rem;
+    grid-template-columns: minmax(0, 1fr) 132px;
+    gap: 1.25rem;
     align-items: start;
 }
 
@@ -518,7 +518,7 @@ footer {
 .exp-shot img {
     display: block;
     width: 100%;
-    height: 150px;
+    height: 104px;
     object-fit: cover;
     object-position: top center;
     transition: transform 0.25s ease;
