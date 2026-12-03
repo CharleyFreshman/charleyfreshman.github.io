@@ -72,11 +72,11 @@
                     <p class="experience-desc lang-en hidden">Turns life decisions into a quantified competition: one attribute choice every 5 years, ranked against NPCs or a second player.</p>
                     <ul class="desc-bullets lang-zh">
                         <li>为保证竞技公平，18 属性间 153 组协同系数全部固定、六类社会关系严格零和或可加；NPC 难度只体现在目标函数权重，不做数值作弊。</li>
-                        <li>对局可复现——同一随机种子完整重放；三档 AI 两两各 400 局对拍，胜率 72%/92%，难度梯度确有区分度。</li>
+                        <li>实验可复现：给定相同随机种子、天赋、人数与决策序列即可完整重放；三档 AI 两两各 400 局对拍，胜率 72%/92%，难度梯度确有区分度。</li>
                     </ul>
                     <ul class="desc-bullets lang-en hidden">
                         <li>Fairness by construction: all 153 synergy coefficients are fixed and the six social relations are strictly zero-sum or additive; NPC tiers differ only in objective weights, never in hidden stats.</li>
-                        <li>Fully replayable from a single seed; validated by 400-run head-to-heads per pairing (win rates 72% / 92%), confirming the difficulty curve is real.</li>
+                        <li>Fully replayable given the same seed, talents, player count and decision sequence; validated by 400-run head-to-heads per pairing (win rates 72% / 92%), confirming the difficulty curve is real.</li>
                     </ul>
                     <div class="project-links">
                         <a href="https://github.com/CharleyFreshman/LifeGame" target="_blank"><i class="fab fa-github"></i> Code</a>
@@ -92,7 +92,7 @@
                 <div class="exp-main">
                     <div class="experience-header">
                         <span class="experience-title lang-zh">《MAHO TRACE · 魔法轨迹》</span>
-                        <span class="experience-title lang-en hidden">MAHO Expedition — Gesture-based 2D Game Prototype</span>
+                        <span class="experience-title lang-en hidden">MAHO TRACE — Gesture-based 2D Combat Prototype</span>
                         <span class="experience-date">Sep 2026 - Present</span>
                     </div>
                     <p class="experience-desc lang-zh">俯视角战斗原型，难点在数值闭环：元素克制、材料经济与 Boss 特性，每次出手都要做取舍。</p>
@@ -153,11 +153,11 @@
                 <p class="experience-desc lang-zh">给定文献库，判定陈述真伪并定位到具体章节；评分为检索与判定双重要求。</p>
                 <p class="experience-desc lang-en hidden">Judges whether a claim holds against a paper corpus and cites the exact section; scoring requires both retrieval and verdict to be right.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索本身只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定，而不是盲目换模型。</li>
+                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定，而不是盲目换模型。</li>
                     <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批，也不会重复消耗额度。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but two-level IDF recall is only 78.5% (72.8% end-to-end) — so effort went into retrieval, not into swapping models.</li>
+                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the two-level IDF retrieval hit rate is only 78.5% (72.8% end-to-end) — so effort went into retrieval, not into swapping models.</li>
                     <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure neither kills the run nor re-spends quota.</li>
                 </ul>
                 <div class="project-links">
@@ -287,7 +287,8 @@
                     <span class="skill-tag">Docker</span>
                     <span class="skill-tag">LLM APIs</span>
                     <span class="skill-tag">RAG</span>
-                    <span class="skill-tag">强化学习 (Q-table / PPO)</span>
+                    <span class="skill-tag lang-zh">强化学习 (Q-table / PPO)</span>
+                    <span class="skill-tag lang-en hidden">Reinforcement Learning (Q-table / PPO)</span>
                 </div>
             </div>
         </div>
