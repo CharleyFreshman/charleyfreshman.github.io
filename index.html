@@ -61,72 +61,87 @@
             <h2 class="section-title lang-zh">项目经验</h2>
             <h2 class="section-title lang-en hidden">Projects & Experience</h2>
 
-            <div class="experience-item">
-                <div class="experience-header">
-                    <span class="experience-title lang-zh">《LifeGame · 人生如戏》</span>
-                    <span class="experience-title lang-en hidden">LifeGame — Competitive Life Simulation</span>
-                    <span class="experience-date">Dec 2026 - Present</span>
+            <div class="experience-item has-shot">
+                <div class="exp-main">
+                    <div class="experience-header">
+                        <span class="experience-title lang-zh">《LifeGame · 人生如戏》</span>
+                        <span class="experience-title lang-en hidden">LifeGame — Competitive Life Simulation</span>
+                        <span class="experience-date">Dec 2026 - Present</span>
+                    </div>
+                    <p class="experience-desc lang-zh">把"人生决策"做成可量化竞技：每 5 年选一次属性组合，与 NPC 或真人同场结算排名。</p>
+                    <p class="experience-desc lang-en hidden">Turns life decisions into a quantified competition: one attribute choice every 5 years, ranked against NPCs or a second player.</p>
+                    <ul class="desc-bullets lang-zh">
+                        <li>为保证竞技公平，18 属性间 153 组协同系数全部固定、六类社会关系严格零和或可加；NPC 难度只体现在目标函数权重，不做数值作弊。</li>
+                        <li>对局可复现——同一随机种子完整重放；三档 AI 两两各 400 局对拍，胜率 72%/92%，难度梯度确有区分度。</li>
+                    </ul>
+                    <ul class="desc-bullets lang-en hidden">
+                        <li>Fairness by construction: all 153 synergy coefficients are fixed and the six social relations are strictly zero-sum or additive; NPC tiers differ only in objective weights, never in hidden stats.</li>
+                        <li>Fully replayable from a single seed; validated by 400-run head-to-heads per pairing (win rates 72% / 92%), confirming the difficulty curve is real.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/CharleyFreshman/LifeGame" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="https://charleyfreshman.github.io/LifeGame/" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
+                    </div>
                 </div>
-                <p class="experience-desc lang-zh">把"人生决策"做成可量化竞技：每 5 年选一次属性组合，与 NPC 或真人同场结算排名。</p>
-                <p class="experience-desc lang-en hidden">Turns life decisions into a quantified competition: one attribute choice every 5 years, ranked against NPCs or a second player.</p>
-                <ul class="desc-bullets lang-zh">
-                    <li>为保证竞技公平，18 属性间 153 组协同系数全部固定、六类社会关系严格零和或可加；NPC 难度只体现在目标函数权重，不做数值作弊。</li>
-                    <li>对局可复现——同一随机种子完整重放；三档 AI 两两各 400 局对拍，胜率 72%/92%，难度梯度确有区分度。</li>
-                </ul>
-                <ul class="desc-bullets lang-en hidden">
-                    <li>Fairness by construction: all 153 synergy coefficients are fixed and the six social relations are strictly zero-sum or additive; NPC tiers differ only in objective weights, never in hidden stats.</li>
-                    <li>Fully replayable from a single seed; validated by 400-run head-to-heads per pairing (win rates 72% / 92%), confirming the difficulty curve is real.</li>
-                </ul>
-                <div class="project-links">
-                    <a href="https://github.com/CharleyFreshman/LifeGame" target="_blank"><i class="fab fa-github"></i> Code</a>
-                    <a href="https://charleyfreshman.github.io/LifeGame/" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
-                </div>
+                <a class="exp-shot" href="picture/LifeGame.png" data-lightbox>
+                    <img src="picture/LifeGame.png" alt="LifeGame 结算与排行榜界面" loading="lazy">
+                </a>
             </div>
 
-            <div class="experience-item">
-                <div class="experience-header">
-                    <span class="experience-title lang-zh">《MAHO TRACE · 魔法轨迹》</span>
-                    <span class="experience-title lang-en hidden">MAHO Expedition — Gesture-based 2D Game Prototype</span>
-                    <span class="experience-date">Sep 2026 - Present</span>
+            <div class="experience-item has-shot">
+                <div class="exp-main">
+                    <div class="experience-header">
+                        <span class="experience-title lang-zh">《MAHO TRACE · 魔法轨迹》</span>
+                        <span class="experience-title lang-en hidden">MAHO Expedition — Gesture-based 2D Game Prototype</span>
+                        <span class="experience-date">Sep 2026 - Present</span>
+                    </div>
+                    <p class="experience-desc lang-zh">俯视角战斗原型，难点在数值闭环：元素克制、材料经济与 Boss 特性，每次出手都要做取舍。</p>
+                    <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss characteristics pull against each other, forcing a trade-off on every cast.</p>
+                    <ul class="desc-bullets lang-zh">
+                        <li>集成 $1 Unistroke 实现零依赖手势识别，同一套逻辑同时覆盖鼠标与触屏，移动端不需要额外适配层。</li>
+                        <li>战斗循环（元素材料 → 组合法术 → 多阶段 Boss）与全部美术均由 Canvas 程序化绘制，点击即玩。</li>
+                        <li>另做过自动操作 Agent：规则战术层保底 + Q 表 / PPO 训练管线，固定口径 300 局评测调优。</li>
+                    </ul>
+                    <ul class="desc-bullets lang-en hidden">
+                        <li>Integrated the $1 Unistroke recognizer with zero dependencies — one code path serves both mouse and touch, so mobile needs no separate adaptation layer.</li>
+                        <li>Combat loop (elemental resource → combined spells → multi-phase bosses) and all visuals are procedurally drawn on Canvas, so the game opens instantly.</li>
+                        <li>Also prototyped an auto-play agent: rule-based tactics baseline plus Q-table / PPO pipelines, tuned under a fixed 300-run protocol.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/CharleyFreshman/Expedition" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="https://charleyfreshman.github.io/Expedition/" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
+                    </div>
                 </div>
-                <p class="experience-desc lang-zh">俯视角战斗原型，难点在数值闭环：元素克制、材料经济与 Boss 特性，每次出手都要做取舍。</p>
-                <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss characteristics pull against each other, forcing a trade-off on every cast.</p>
-                <ul class="desc-bullets lang-zh">
-                    <li>集成 $1 Unistroke 实现零依赖手势识别，同一套逻辑同时覆盖鼠标与触屏，移动端不需要额外适配层。</li>
-                    <li>战斗循环（元素材料 → 组合法术 → 多阶段 Boss）与全部美术均由 Canvas 程序化绘制，点击即玩。</li>
-                    <li>另做过自动操作 Agent：规则战术层保底 + Q 表 / PPO 训练管线，固定口径 300 局评测调优。</li>
-                </ul>
-                <ul class="desc-bullets lang-en hidden">
-                    <li>Integrated the $1 Unistroke recognizer with zero dependencies — one code path serves both mouse and touch, so mobile needs no separate adaptation layer.</li>
-                    <li>Combat loop (elemental resource → combined spells → multi-phase bosses) and all visuals are procedurally drawn on Canvas, so the game opens instantly.</li>
-                    <li>Also prototyped an auto-play agent: rule-based tactics baseline plus Q-table / PPO pipelines, tuned under a fixed 300-run protocol.</li>
-                </ul>
-                <div class="project-links">
-                    <a href="https://github.com/CharleyFreshman/Expedition" target="_blank"><i class="fab fa-github"></i> Code</a>
-                    <a href="https://charleyfreshman.github.io/Expedition/" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
-                </div>
+                <a class="exp-shot" href="picture/99通关.png" data-lightbox>
+                    <img src="picture/99通关.png" alt="MAHO TRACE 第 99 波 Boss 战斗截图" loading="lazy">
+                </a>
             </div>
 
-            <div class="experience-item">
-                <div class="experience-header">
-                    <span class="experience-title lang-zh">CPF-MBTI · 可解释性格预测</span>
-                    <span class="experience-title lang-en hidden">CPF-MBTI · Interpretable Personality Predictor</span>
-                    <span class="experience-date">Oct 2026 - Nov 2026</span>
+            <div class="experience-item has-shot">
+                <div class="exp-main">
+                    <div class="experience-header">
+                        <span class="experience-title lang-zh">CPF-MBTI · 可解释性格预测</span>
+                        <span class="experience-title lang-en hidden">CPF-MBTI · Interpretable Personality Predictor</span>
+                        <span class="experience-date">Oct 2026 - Nov 2026</span>
+                    </div>
+                    <p class="experience-desc lang-zh">用家庭经济/文化资本（CPF 理论）推断 MBTI 的完整数据产品，重点在方法论是否站得住。</p>
+                    <p class="experience-desc lang-en hidden">A complete data product inferring MBTI from family economic/cultural capital (CPF theory), with methodology as the real deliverable.</p>
+                    <ul class="desc-bullets lang-zh">
+                        <li>按 CPF 理论分组做特征筛选，配合嵌套交叉验证与置换检验防住小样本最常见的泄漏与过拟合；出于真实样本获取难度，尚不足以得出普遍性结论。</li>
+                        <li>交付完整：训练管线 → FastAPI 解释链（给出证据而非单一标签）→ 离线前端，填问卷即可本地得到预测。</li>
+                    </ul>
+                    <ul class="desc-bullets lang-en hidden">
+                        <li>CPF-grouped feature selection plus nested CV and permutation tests to rule out the leakage and overfitting that plague small samples; with 39 samples it cannot support universal prediction.</li>
+                        <li>A complete delivery: training pipeline → FastAPI explanation chain (evidence, not just a label) → offline frontend, so users can get a local prediction from the survey.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/CharleyFreshman/CPF-MBTI" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="https://charleyfreshman.github.io/CPF-MBTI/web/cpf.html" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
+                    </div>
                 </div>
-                <p class="experience-desc lang-zh">用家庭经济/文化资本（CPF 理论）推断 MBTI 的完整数据产品，重点在方法论是否站得住。</p>
-                <p class="experience-desc lang-en hidden">A complete data product inferring MBTI from family economic/cultural capital (CPF theory), with methodology as the real deliverable.</p>
-                <ul class="desc-bullets lang-zh">
-                    <li>按 CPF 理论分组做特征筛选，配合嵌套交叉验证与置换检验防住小样本最常见的泄漏与过拟合；出于真实样本获取难度，尚不足以得出普遍性结论。</li>
-                    <li>交付完整：训练管线 → FastAPI 解释链（给出证据而非单一标签）→ 离线前端，填问卷即可本地得到预测。</li>
-                </ul>
-                <ul class="desc-bullets lang-en hidden">
-                    <li>CPF-grouped feature selection plus nested CV and permutation tests to rule out the leakage and overfitting that plague small samples: howeveer, 39 samples cannot support universal prediction.</li>
-                    <li>A complete delivery: training pipeline → FastAPI explanation chain (evidence, not just a label) → offline frontend, so users can get a local prediction from the survey.</li>
-                </ul>
-                <div class="project-links">
-                    <a href="https://github.com/CharleyFreshman/CPF-MBTI" target="_blank"><i class="fab fa-github"></i> Code</a>
-                    <a href="https://charleyfreshman.github.io/CPF-MBTI/web/cpf.html" target="_blank"><i class="fas fa-play-circle"></i> Play</a>
-                </div>
+                <a class="exp-shot" href="picture/MBTI.png" data-lightbox>
+                    <img src="picture/MBTI.png" alt="CPF-MBTI 预测结果界面" loading="lazy">
+                </a>
             </div>
 
            <div class="experience-item">
@@ -311,6 +326,11 @@
         </div>
     </footer>
 
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" hidden>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
     <!-- Language Switch Script -->
     <script>
         const langZhBtn = document.getElementById('lang-zh');
@@ -330,6 +350,24 @@
             document.querySelectorAll('.lang-zh').forEach(el => el.classList.add('hidden'));
             document.querySelectorAll('.lang-en').forEach(el => el.classList.remove('hidden'));
             document.documentElement.lang = 'en';
+        });
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('[data-lightbox]').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                lightboxImg.src = link.getAttribute('href');
+                lightboxImg.alt = link.querySelector('img').alt;
+                lightbox.hidden = false;
+            });
+        });
+
+        const closeLightbox = () => { lightbox.hidden = true; lightboxImg.src = ''; };
+        lightbox.addEventListener('click', closeLightbox);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
         });
     </script>
 </body>
