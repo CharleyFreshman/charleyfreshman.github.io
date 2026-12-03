@@ -101,7 +101,7 @@ nav {
 
 /* About Section with Profile */
 #about {
-    padding: 4rem 0;
+    padding: 2.5rem 0;
     border-bottom: 1px solid var(--light-gray);
 }
 
@@ -248,7 +248,7 @@ h1 {
 
 /* Section Styles */
 section {
-    padding: 3rem 0;
+    padding: 2rem 0;
     border-bottom: 1px solid var(--light-gray);
 }
 
@@ -268,7 +268,7 @@ section:last-child {
 
 /* Education Section */
 .education-item {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 .education-item:last-child {
@@ -305,7 +305,7 @@ section:last-child {
 
 /* Experience Section */
 .experience-item {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 .experience-item:last-child {
