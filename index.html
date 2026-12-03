@@ -182,12 +182,12 @@
 
             <div class="experience-item">
                 <div class="experience-header">
-                    <span class="experience-title lang-zh">Kaggle: SUFE-NLP-25-Autumn-Project-1 NLP 对抗鲁棒性检测</span>
+                    <span class="experience-title lang-zh">Kaggle: SUFE-NLP-25-Autumn-Project-1 · NLP 对抗鲁棒性检测</span>
                     <span class="experience-title lang-en hidden">Adversarially Robust AI Text Detection</span>
                     <span class="experience-date">Dec 2025</span>
                 </div>
-                <div class="experience-desc lang-zh">构建 AI 生成文本 4 分类检测器：预处理反向修复 11 种测试集扰动（同形异义字、零宽空格、拼写/同义词替换等），TF-IDF + LightGBM 准确率 0.715，竞赛前 20%（CPU 训练约 2 分钟）。</div>
-                <div class="experience-desc lang-en hidden">4-class AI text detector on Kaggle: preprocessing reverses 11 test-time perturbations (homoglyphs, zero-width spaces, spelling/synonym swaps); TF-IDF + LightGBM hits 0.715 accuracy, top 20% (≈2 min on CPU).</div>
+                <div class="experience-desc lang-zh">构建 AI 生成文本 4 分类检测器，双路线并行：① TF-IDF + LightGBM 基线，准确率 0.715，竞赛前 20%（CPU 约 2 分钟）；② DeBERTa-v3 语义路线，[CLS] 768 维向量与 TF-IDF、12 维统计特征（大小写/数字/标点比例、词汇多样性）拼接融合后接 MLP/SVM 分类，另实现端到端微调版本（3 折交叉验证、label smoothing、余弦退火、fp16）。预处理反向修复 11 种对抗扰动（同形异义字、零宽空格、拼写/同义词替换、模型释义），并以同套攻击函数在训练期做 50% 数据增强。</div>
+                <div class="experience-desc lang-en hidden">4-class AI text detector with two parallel routes: (1) TF-IDF + LightGBM baseline, 0.715 accuracy, top 20% (≈2 min on CPU); (2) DeBERTa-v3 semantic route fusing 768-d [CLS] embeddings with TF-IDF and 12 handcrafted stats (case/digit/punctuation ratios, lexical diversity) into MLP/SVM, plus an end-to-end fine-tuned variant (3-fold CV, label smoothing, cosine schedule, fp16). Preprocessing reverses 11 adversarial perturbations (homoglyphs, zero-width spaces, spelling/synonym swaps, model paraphrase), which are also reused for 50% training-time augmentation.</div>
             </div>
 
             <div class="experience-item">
