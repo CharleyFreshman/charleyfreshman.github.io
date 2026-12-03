@@ -67,13 +67,15 @@
                     <span class="experience-title lang-en hidden">LifeGame — Competitive Life Simulation</span>
                     <span class="experience-date">Dec 2026 - Present</span>
                 </div>
+                <p class="experience-desc lang-zh">把"人生决策"做成可量化竞技：每 5 年选一次属性组合，与 NPC 或真人同场结算排名。</p>
+                <p class="experience-desc lang-en hidden">Turns life decisions into a quantified competition: one attribute choice every 5 years, ranked against NPCs or a second player.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>公平性优先：18 属性 × 153 固定协同系数、六类严格零和/可加关系；NPC 难度是目标函数权重差异，而非能力作弊。</li>
-                    <li>可复现：指定种子可复跑同一场对局；高/中/低 NPC 两两 400 局胜率 72%/92% 已实测。</li>
+                    <li>为保证竞技公平，18 属性间 153 组协同系数全部固定、六类社会关系严格零和或可加；NPC 难度只体现在目标函数权重，不做数值作弊。</li>
+                    <li>对局可复现——同一随机种子完整重放；三档 AI 两两各 400 局对拍，胜率 72%/92%，难度梯度确有区分度。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Fairness first: 18 attributes × 153 fixed synergy pairs, six strictly zero-sum/additive relations; NPC tiers differ in objective weights, not hidden stats.</li>
-                    <li>Fully reproducible: same-seed replays match exactly; verified via 400-run head-to-head win rates (H 72% vs M, M 72% vs L, H 92% vs L).</li>
+                    <li>Fairness by construction: all 153 synergy coefficients are fixed and the six social relations are strictly zero-sum or additive; NPC tiers differ only in objective weights, never in hidden stats.</li>
+                    <li>Fully replayable from a single seed; validated by 400-run head-to-heads per pairing (win rates 72% / 92%), confirming the difficulty curve is real.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/LifeGame" target="_blank"><i class="fab fa-github"></i> Code</a>
@@ -87,13 +89,15 @@
                     <span class="experience-title lang-en hidden">MAHO Expedition — Gesture-based 2D Game Prototype</span>
                     <span class="experience-date">Sep 2026 - Present</span>
                 </div>
+                <p class="experience-desc lang-zh">俯视角战斗原型，难点在于"手势施法"这一非标准输入如何做到即画即中。</p>
+                <p class="experience-desc lang-en hidden">A top-down combat prototype whose hard problem is making a non-standard input — gesture casting — feel accurate and immediate.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>$1 Unistroke 零依赖手势识别，桌面鼠标 + 移动端触屏通用。</li>
-                    <li>元素材料 → 组合施法 → Boss 多阶段成长，纯 Canvas 自绘。</li>
+                    <li>集成 $1 Unistroke 实现零依赖手势识别，同一套逻辑同时覆盖鼠标与触屏，移动端不需要额外适配层。</li>
+                    <li>战斗循环（元素材料 → 组合法术 → 多阶段 Boss）与全部美术均由 Canvas 程序化绘制，双击页面即开玩，无资源加载等待。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>$1 Unistroke gesture recognizer (zero deps, mouse + touch).</li>
-                    <li>Elemental resource → combined spells → multi-phase boss, all procedurally drawn on Canvas.</li>
+                    <li>Integrated the $1 Unistroke recognizer with zero dependencies — one code path serves both mouse and touch, so mobile needs no separate adaptation layer.</li>
+                    <li>Combat loop (elemental resource → combined spells → multi-phase bosses) and all visuals are procedurally drawn on Canvas, so the game opens instantly with no asset loading.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/Expedition" target="_blank"><i class="fab fa-github"></i> Code</a>
@@ -107,13 +111,15 @@
                     <span class="experience-title lang-en hidden">CPF-MBTI · Interpretable Personality Predictor</span>
                     <span class="experience-date">Oct 2026 - Nov 2026</span>
                 </div>
+                <p class="experience-desc lang-zh">用家庭经济/文化资本（CPF 理论）推断 MBTI 的完整数据产品，重点在方法论是否站得住。</p>
+                <p class="experience-desc lang-en hidden">A complete data product inferring MBTI from family economic/cultural capital (CPF theory), with methodology as the real deliverable.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>以 CPF 理论（经济→文化资本→成长环境）为框架，从 29 字段预测 MBTI 四维度；诚实结论：39 样本尚不具备可复现预测能力。</li>
-                    <li>完整闭环：Python + scikit-learn 训练流水线（嵌套 CV、置换检验、CPF 分组特征筛选，严格防泄漏）+ FastAPI 解释链 + 离线 JS 前端。</li>
+                    <li>按 CPF 理论分组做特征筛选，配合嵌套交叉验证与置换检验防住小样本最常见的泄漏与过拟合；结论如实给出——39 条样本尚不足以支撑可复现预测。</li>
+                    <li>结论虽为负，交付仍完整：训练管线 → FastAPI 解释链（给出证据而非单一标签）→ 离线前端，填问卷即可本地得到预测。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>CPF-theory framework, 29 features → four MBTI dimensions; honest conclusion: 39 samples are not enough for reproducible prediction.</li>
-                    <li>End-to-end product: Python + scikit-learn pipeline (nested CV, permutation test, CPF-grouped feature subset search, strict leak prevention) + FastAPI reasoning chain + offline JS frontend.</li>
+                    <li>CPF-grouped feature selection plus nested CV and permutation tests to rule out the leakage and overfitting that plague small samples — landing on an honest conclusion: 39 samples cannot support reproducible prediction.</li>
+                    <li>A negative result, but a complete delivery: training pipeline → FastAPI explanation chain (evidence, not just a label) → offline frontend, so users can get a local prediction from the survey.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/CPF-MBTI" target="_blank"><i class="fab fa-github"></i> Code</a>
@@ -127,13 +133,15 @@
                     <span class="experience-title lang-en hidden">RAG &amp; LLM Scientific Fact Verification</span>
                     <span class="experience-date">Aug 2026 - Sep 2026</span>
                 </div>
+                <p class="experience-desc lang-zh">给定文献库，判定陈述真伪并定位到具体章节；评分为检索与判定双重要求。</p>
+                <p class="experience-desc lang-en hidden">Judges whether a claim holds against a paper corpus and cites the exact section; scoring requires both retrieval and verdict to be right.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>核心洞察：瓶颈在检索而非 LLM（两级 IDF 78.5%，检索正确时标签 92.7%，端到端 72.8%）。</li>
-                    <li>工程兜底：64 线程并发 + 超时 + pattern 回退 + checkpoint 续跑 + 硬绑 provider 防烧免费额度。</li>
+                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索本身只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定，而不是盲目换模型。</li>
+                    <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批，也不会重复消耗额度。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Core insight: bottleneck is retrieval, not the LLM (two-level IDF 78.5%, label 92.7% when retrieval correct, end-to-end 72.8%).</li>
-                    <li>Engineering safeguards: 64-thread concurrency + timeout + pattern fallback + checkpoint auto-resume + provider hard-binding to avoid draining free quotas.</li>
+                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but two-level IDF recall is only 78.5% (72.8% end-to-end) — so effort went into retrieval, not into swapping models.</li>
+                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure neither kills the run nor re-spends quota.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
