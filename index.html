@@ -41,10 +41,10 @@
                     <p class="contact-info lang-zh">NUS 数据科学与机器学习硕士在读</p>
                     <p class="contact-info lang-en hidden">MSc in Data Science &amp; Machine Learning, NUS</p>
                     <div class="social-links">
+                        <a href="picture/Song sifan-CV.pdf" target="_blank" class="social-icon" title="CV"><i class="fas fa-file-pdf"></i></a>
                         <a href="https://x.com/Mochitsuki_574" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
                         <a href="mailto:sifansong432@qq.com" class="social-icon"><i class="fas fa-envelope"></i></a>
                         <a href="https://github.com/CharleyFreshman" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="picture/Song sifan-CV.pdf" target="_blank" class="social-icon" title="CV"><i class="fas fa-file-pdf"></i></a>
                     </div>
                 </div>
             </div>
@@ -154,12 +154,14 @@
                 <p class="experience-desc lang-zh">给定文献库，判定陈述真伪并定位到具体章节；评分为检索与判定双重要求。</p>
                 <p class="experience-desc lang-en hidden">Judges whether a claim holds against a paper corpus and cites the exact section; scoring requires both retrieval and verdict to be right.</p>
                 <ul class="desc-bullets lang-zh">
-                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而两级 IDF 检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定。</li>
+                    <li>检索链路：BM25 召回 100 个候选章节 → TinyBERT 重排保留 20 个 → 把陈述与这 20 段原文一起交给 DeepSeek，由它返回命中编号与 0/1 标签，脚本据此回填提交文件；测试集去重后 1,975 条陈述（另有 9 条重复）全部核验。</li>
+                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而重排后 top-20 的检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定。</li>
                     <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批。</li>
                 </ul>
                 <ul class="desc-bullets lang-en hidden">
-                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the two-level IDF retrieval hit rate is only 78.5% (72.8% end-to-end) — so effort went into retrieval.</li>
-                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure kills the run.</li>
+                    <li>Pipeline: BM25 recalls 100 candidate sections → TinyBERT reranks to top 20 → DeepSeek judges the claim against those passages and returns the matched id plus a 0/1 verdict, which the script writes back to the submission CSV; all 1,975 distinct claims (9 duplicates aside) were verified.</li>
+                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the top-20 hit rate after reranking is only 78.5% (72.8% end-to-end) — so effort went into retrieval.</li>
+                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure doesn't kill the run.</li>
                 </ul>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
