@@ -162,18 +162,8 @@
                     <span class="experience-title lang-en hidden">RAG &amp; LLM Scientific Fact Verification</span>
                     <span class="experience-date">Aug 2026 - Sep 2026</span>
                 </div>
-                <p class="experience-desc lang-zh">给定文献库，判定陈述真伪并定位到具体章节；评分为检索与判定双重要求。</p>
-                <p class="experience-desc lang-en hidden">Judges whether a claim holds against a paper corpus and cites the exact section; scoring requires both retrieval and verdict to be right.</p>
-                <ul class="desc-bullets lang-zh">
-                    <li>检索链路：BM25 召回 100 个候选章节 → TinyBERT 重排保留 20 个 → 把陈述与这 20 段原文一起交给 DeepSeek，由它返回命中编号与 0/1 标签，脚本据此回填提交文件；测试集去重后 1,975 条陈述（另有 9 条重复）全部核验。</li>
-                    <li>分层评估把问题定位清楚：检索命中时 LLM 判定准确率 92.7%，而重排后 top-20 的检索命中率只有 78.5%，端到端 72.8%——瓶颈在检索，优化方向由此确定。</li>
-                    <li>面向长时间批量跑做了工程兜底：并发 + 超时 + 规则回退 + checkpoint 续跑，单条失败不中断整批。</li>
-                </ul>
-                <ul class="desc-bullets lang-en hidden">
-                    <li>Pipeline: BM25 recalls 100 candidate sections → TinyBERT reranks to top 20 → DeepSeek judges the claim against those passages and returns the matched id plus a 0/1 verdict, which the script writes back to the submission CSV; all 1,975 distinct claims (9 duplicates aside) were verified.</li>
-                    <li>Staged evaluation isolated the bottleneck: verdict accuracy is 92.7% once retrieval is correct, but the top-20 hit rate after reranking is only 78.5% (72.8% end-to-end) — so effort went into retrieval.</li>
-                    <li>Built for long unattended batches: concurrency, timeouts, rule-based fallback and checkpoint resume, so a single failure doesn't kill the run.</li>
-                </ul>
+                <div class="experience-desc lang-zh">在 21,841 个章节的文献库中定位陈述的来源章节并判定真伪，检索与判定全对才计分。定位交给检索：BM25 在正文与章节名（权重 ×2）上打分，文献分 = 段内最高分 + 0.2 × 标题摘要先验，文献内段落 argmax 直接给出结果；判定交给 LLM，每段只喂与陈述重合最高的 3 句，压住弱模型在长上下文下判伪的倾向。线上 0.706 → 0.794 → 0.852，榜首 0.95；1,975 条去重陈述 8 并发约 8 分钟跑完。</div>
+                <div class="experience-desc lang-en hidden">Locates the source section of a claim in a 21,841-section paper corpus and judges its truth; only exact section and verdict score. Retrieval carries localization: BM25 scores body text plus section titles (weight ×2), paper score = best section score + 0.2 × title/abstract prior, and an in-paper argmax yields the answer; the LLM is left with the verdict, fed only the 3 sentences with the highest overlap per passage, which stops a weak model from defaulting to false on long context. Online score improved 0.706 → 0.794 → 0.852 (leaderboard top 0.95); 1,975 distinct claims run in about 8 minutes at 8-way concurrency.</div>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
                 </div>
