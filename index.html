@@ -66,7 +66,7 @@
                     <div class="experience-header">
                         <span class="experience-title lang-zh">《MAHO TRACE · 魔法轨迹》</span>
                         <span class="experience-title lang-en hidden">MAHO TRACE — Gesture-based 2D Combat Prototype</span>
-                        <span class="experience-date">Sep 2026 - Present</span>
+                        <span class="experience-date">Sep 2026 - Dec 2026</span>
                     </div>
                     <p class="experience-desc lang-zh">2D 俯视角战斗，设计难点是数值闭环：法术效果、材料成本与怪物特性，每次出手都要有取舍。</p>
                     <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss characteristics pull against each other, forcing a trade-off on every cast.</p>
@@ -96,7 +96,7 @@
                     <div class="experience-header">
                         <span class="experience-title lang-zh">《LifeGame · 人生如戏》</span>
                         <span class="experience-title lang-en hidden">LifeGame — Competitive Life Simulation</span>
-                        <span class="experience-date">Dec 2026 - Present</span>
+                        <span class="experience-date">Dec 2026</span>
                     </div>
 
                     <p class="experience-desc lang-zh">将人生决策转化为量化博弈：玩家每 5 年选择属性组合，与 NPC 或真人竞技排名。基于 153 组固定协同系数及六类零和/加性社会关系构建透明规则；三档 NPC 仅调整目标权重，无选项泄露。每组经 400 局对战验证，胜率约为 72% / 72% / 92%。</p>
@@ -147,7 +147,7 @@
                 <div class="experience-header">
                     <span class="experience-title lang-zh">RAG &amp; LLM 文献事实验证系统</span>
                     <span class="experience-title lang-en hidden">RAG &amp; LLM Scientific Fact Verification</span>
-                    <span class="experience-date">Aug 2026 - Sep 2026</span>
+                    <span class="experience-date">Aug 2026 - Dec 2026</span>
                 </div>
                 <div class="experience-desc lang-zh">在 21,841 个章节的文献库中定位陈述的来源章节并判定真伪，检索与判定全对才计分。定位交给检索：BM25 在正文与章节名（权重 ×2）上打分，文献分 = 段内最高分 + 0.2 × 标题摘要先验，文献内段落 argmax 直接给出结果；判定交给 LLM，每段只喂与陈述重合最高的 3 句，压住弱模型在长上下文判伪的倾向。线上得分 0.852 ；标签由 NIM 免费小模型判定，纯 CPU 8 并发每分钟约 282 条。</div>
                 <div class="experience-desc lang-en hidden">Located source sections and verified claims across a corpus of 21,841 paper sections, with credit awarded only when both retrieval and verdict were correct. Used BM25 to score body text and section titles (×2 weight), ranking papers by their highest section score plus 0.2 × title/abstract prior; selected the within-paper argmax as the source section. Delegated verdicts to an LLM, providing only the 3 sentences with the highest claim overlap per section to reduce weak-model false predictions on long contexts. Achieved a score of 0.852 using a free NIM-hosted small model for verdicts, with CPU-only 8-way concurrency processing approximately 282 claims per minute.</div>
