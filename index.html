@@ -66,7 +66,7 @@
                     <div class="experience-header">
                         <span class="experience-title lang-zh">《MAHO TRACE · 魔法轨迹》</span>
                         <span class="experience-title lang-en hidden">MAHO TRACE — Gesture-based 2D Combat Prototype</span>
-                        <span class="experience-date">Sep 2026 - Dec 2026</span>
+                        <span class="experience-date">Sep - Dec 2026</span>
                     </div>
                     <p class="experience-desc lang-zh">2D 俯视角战斗，设计难点是数值闭环：法术效果、材料成本与怪物特性，每次出手都要有取舍。</p>
                     <p class="experience-desc lang-en hidden">A top-down combat prototype whose real difficulty is the numeric loop: elemental counters, resource economy and boss characteristics pull against each other, forcing a trade-off on every cast.</p>
@@ -116,7 +116,7 @@
                     <div class="experience-header">
                         <span class="experience-title lang-zh">CPF-MBTI · 客观性格预测</span>
                         <span class="experience-title lang-en hidden">CPF-MBTI · Objective Personality Predictor</span>
-                        <span class="experience-date">Oct 2026 - Nov 2026</span>
+                        <span class="experience-date">May - Nov 2026</span>
                     </div>
                     <p class="experience-desc lang-zh">基于 CPF 理论，以家庭背景、文化资本等信息推断 MBTI 的端到端数据产品。采用理论分组特征筛选、嵌套交叉验证与置换检验控制小样本泄漏及过拟合；构建训练管线、FastAPI 证据解释接口与离线问卷前端，实现本地预测。受限于真实样本量，研究属于实验性，结果仅供参考。</p>
                     <p class="experience-desc lang-en hidden">Built an end-to-end MBTI prediction product using family economic/cultural capital (CPF theory). Applied theory-guided feature selection, nested cross-validation, and permutation tests to mitigate data leakage and overfitting in small samples. Delivered a training pipeline, FastAPI evidence-based explanations, and an offline survey frontend for local prediction. Due to limited real-world samples, results remain experimental and are intended for reference only.</p>
@@ -128,6 +128,20 @@
                 <a class="exp-shot" href="picture/MBTI.png" data-lightbox>
                     <img src="picture/MBTI.png" alt="CPF-MBTI 预测结果界面" loading="lazy">
                 </a>
+            </div>
+
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title lang-zh">VARE · 智能体可验证训练与评测</span>
+                    <span class="experience-title lang-en hidden">VARE — Verifiable Agentic Reliability &amp; Evaluation</span>
+                    <span class="experience-date">Dec 2026</span>
+                </div>
+                <div class="experience-desc lang-zh">从零实现 LLM Coding Agent 的可验证闭环：隔离工作区中搜索、改码、跑测试，四策略同预算配对；56 题分级 Benchmark（含真实仓库任务）+ AI 生成任务管线（参考解变异注入、Jaccard 去重），SFT / DPO / 拒绝采样 / GRPO 固定口径评测。结论：前三者均负向，只放大工具调用不落盘；GRPO 修复奖励子进程解释器 bug 后单步 pass@1 0.643，但留出集 0.743→0.700，增益只存在于训练题；recovery 以公开测试通过数下降为回滚条件，退化题回归 4/4。</div>
+                <div class="experience-desc lang-en hidden">Built a verifiable loop for an LLM coding agent from scratch: searching, editing and running tests in isolated workspaces with four strategies compared under identical budgets, plus a 56-task levelled benchmark (including real repo tasks) and an LLM task generator (reference-solution mutation, Jaccard dedup), with SFT / DPO / rejection sampling / GRPO evaluated under one fixed protocol. Findings: the first three are negative, inflating tool calls without writing files; after fixing a wrong-interpreter bug in the reward subprocess, GRPO reaches 0.643 single-step pass@1 but drops 0.743→0.700 on a held-out set — gains exist only on training tasks; recovery rolls back only when public-test passes drop, recovering regressions 4/4.</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/VARE" target="_blank"><i class="fab fa-github"></i> Code</a>
+                </div>
             </div>
 
             <div class="experience-item">
@@ -147,7 +161,7 @@
                 <div class="experience-header">
                     <span class="experience-title lang-zh">RAG &amp; LLM 文献事实验证系统</span>
                     <span class="experience-title lang-en hidden">RAG &amp; LLM Scientific Fact Verification</span>
-                    <span class="experience-date">Aug 2026 - Dec 2026</span>
+                    <span class="experience-date">Aug - Dec 2026</span>
                 </div>
                 <div class="experience-desc lang-zh">在 21841 个章节的文献库中定位陈述的来源章节并判定真伪，检索与判定全对才计分。定位交给检索：BM25 在正文与章节名（权重 ×2）上打分，文献分 = 段内最高分 + 0.2 × 标题摘要先验，文献内段落 argmax 直接给出结果；判定交给 LLM，每段只喂与陈述重合最高的 3 句，压住弱模型在长上下文判伪的倾向。线上得分 0.852 ；标签由 NIM 免费小模型判定，纯 CPU 8 并发每分钟约 282 条。</div>
                 <div class="experience-desc lang-en hidden">Located source sections and verified claims across a corpus of 21,841 paper sections, with credit awarded only when both retrieval and verdict were correct. Used BM25 to score body text and section titles (×2 weight), ranking papers by their highest section score plus 0.2 × title/abstract prior; selected the within-paper argmax as the source section. Delegated verdicts to an LLM, providing only the 3 sentences with the highest claim overlap per section to reduce weak-model false predictions on long contexts. Achieved a score of 0.852 using a free NIM-hosted small model for verdicts, with CPU-only 8-way concurrency processing approximately 282 claims per minute.</div>
@@ -155,7 +169,6 @@
                     <a href="https://github.com/CharleyFreshman/RAG" target="_blank"><i class="fab fa-github"></i> Code</a>
                 </div>
             </div>
-
 
 
            <div class="experience-item">
