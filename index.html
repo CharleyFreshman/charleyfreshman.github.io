@@ -137,10 +137,23 @@
                     <span class="experience-title lang-en hidden">VARE — Verifiable Agentic Reliability &amp; Evaluation</span>
                     <span class="experience-date">Dec 2026</span>
                 </div>
-                <div class="experience-desc lang-zh">从零实现 LLM Coding Agent 的可验证闭环：隔离工作区中搜索、改码、跑测试，四策略同预算配对；56 题分级 Benchmark（含真实仓库任务）+ AI 生成任务管线（参考解变异注入、Jaccard 去重），SFT / DPO / 拒绝采样 / GRPO 固定口径评测。结论：前三者均负向，只放大工具调用不落盘；GRPO 修复奖励子进程解释器 bug 后单步 pass@1 0.643，但留出集 0.743→0.700，增益只存在于训练题；recovery 以公开测试通过数下降为回滚条件，退化题回归 4/4。</div>
-                <div class="experience-desc lang-en hidden">Built a verifiable loop for an LLM coding agent from scratch: searching, editing and running tests in isolated workspaces with four strategies compared under identical budgets, plus a 56-task levelled benchmark (including real repo tasks) and an LLM task generator (reference-solution mutation, Jaccard dedup), with SFT / DPO / rejection sampling / GRPO evaluated under one fixed protocol. Findings: the first three are negative, inflating tool calls without writing files; after fixing a wrong-interpreter bug in the reward subprocess, GRPO reaches 0.643 single-step pass@1 but drops 0.743→0.700 on a held-out set — gains exist only on training tasks; recovery rolls back only when public-test passes drop, recovering regressions 4/4.</div>
+                <div class="experience-desc lang-zh">从零实现 LLM Coding Agent 的可验证闭环：在隔离工作区内完成代码检索、文件修改、测试执行与失败回滚；构建含真实仓库任务的 56 题分级 Benchmark，支持自动化评测与四策略同预算配对。基于 AI 生成任务管线（参考解变异注入、Jaccard 去重）扩充数据，并以固定口径评测 SFT、DPO、拒绝采样与 GRPO。结论：前三者均负向，仅放大工具调用而不落盘；GRPO 在修复奖励子进程解释器 bug 后单步 pass@1 达 0.643，但留出集由 0.743 降至 0.700，增益仅存在于训练题；recovery 以公开测试通过数下降为回滚条件，退化题回归 4/4。</div>
+                <div class="experience-desc lang-en hidden">Built a verifiable loop for an LLM coding agent: searching, editing and running tests in isolated workspaces with four strategies compared under identical budgets, plus a 56-task levelled benchmark (including real repo tasks) and an LLM task generator (reference-solution mutation, Jaccard dedup), with SFT / DPO / rejection sampling / GRPO evaluated under one fixed protocol. Findings: the first three are negative, inflating tool calls without writing files; after fixing a wrong-interpreter bug in the reward subprocess, GRPO reaches 0.643 single-step pass@1 but drops 0.743→0.700 on a held-out set — gains exist only on training tasks; recovery rolls back only when public-test passes drop, recovering regressions 4/4.</div>
                 <div class="project-links">
                     <a href="https://github.com/CharleyFreshman/VARE" target="_blank"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title lang-zh">CS5224 ESG 分析平台 · 团队项目</span>
+                    <span class="experience-title lang-en hidden">CS5224 ESG Analytics Platform — Full-stack Development</span>
+                    <span class="experience-date">Sep - Nov 2026</span>
+                </div>
+                <div class="experience-desc lang-zh">参与开发基于 React、FastAPI 与 AWS 的企业级 ESG 分析平台，负责后端分析引擎及服务集成，构建数据标准化、同业基准、百分位排名与绩效缺口分析流程。实现 JWT 身份验证、PostgreSQL 租户隔离、S3 文件上传、SQS 异步任务调度及 Worker 执行机制；完善幂等处理、失败恢复与自动化测试，支持端到端数据处理和分析服务。</div>
+                <div class="experience-desc lang-en hidden">Contributed to an enterprise-grade ESG analytics platform built with React, FastAPI and AWS, owning the backend analytics engine and service integration — data normalization, peer benchmarking, percentile ranking and performance-gap analysis. Implemented JWT authentication, PostgreSQL tenant isolation, S3 file upload, SQS async job scheduling and worker execution, with idempotency handling, failure recovery and automated tests covering the end-to-end pipeline.</div>
+                <div class="project-links">
+                    <a href="https://github.com/sctham26/CS5224-Project/tree/backend-analysis" target="_blank"><i class="fab fa-github"></i> Code</a>
                 </div>
             </div>
 
