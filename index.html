@@ -61,6 +61,19 @@
             <h2 class="section-title lang-zh">项目经验</h2>
             <h2 class="section-title lang-en hidden">Projects & Experience</h2>
 
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title lang-zh">VARE · 智能体可靠性后训练与评测</span>
+                    <span class="experience-title lang-en hidden">VARE — Verifiable Agentic Reliability & Evaluation</span>
+                    <span class="experience-date">Dec 2026 - Present</span>
+                </div>
+                <div class="experience-desc lang-zh">独立构建 LLM Coding Agent 可验证执行与评测框架，实现工具调用、隔离执行、测试反馈、失败恢复及四策略同预算对照。构建 56 题分级 Benchmark、30 题 AI 生成任务集及 10 题真实仓库 Pilot（30B 成功率 8/10）。完成 SFT、DPO、拒绝采样与 GRPO 实际训练及泛化评测：发现小模型后训练主要增加工具调用，未改善多轮任务完成；3B GRPO 在 15 题训练集、5 题同族及 14 题跨族留出上均未呈现稳定迁移收益。完成奖励函数、任务难度与训练步数消融，形成可复现的负向研究结论。项目进一步衔接 VARE-CM，探索基于执行证据的持久记忆与跨任务经验迁移。</div>
+                <div class="experience-desc lang-en hidden">Independently built a verifiable LLM coding-agent framework with tool calling, isolated execution, test feedback, failure recovery, and four execution strategies under matched budgets. Developed a 56-task benchmark, 30 validated AI-generated tasks, and a 10-task real-repository pilot (30B success rate: 8/10). Implemented and evaluated SFT, DPO, rejection-sampling RFT, and GRPO. Experiments showed that post-training small models increased tool-call frequency without improving multi-step task completion, while 3B GRPO demonstrated no consistent transfer gains across same-family and cross-family holdouts. Conducted reward, task-difficulty, and training-step ablations, documenting reproducible negative findings. The project establishes the foundation for VARE-CM, exploring persistent evidence-grounded memory and cross-task experience transfer.</div>
+                <div class="project-links">
+                    <a href="https://github.com/CharleyFreshman/VARE" target="_blank"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+
             <div class="experience-item has-shot">
                 <div class="exp-main">
                     <div class="experience-header">
@@ -131,18 +144,6 @@
             </div>
 
 
-            <div class="experience-item">
-                <div class="experience-header">
-                    <span class="experience-title lang-zh">VARE · 智能体可验证训练与评测</span>
-                    <span class="experience-title lang-en hidden">VARE — Verifiable Agentic Reliability &amp; Evaluation</span>
-                    <span class="experience-date">Dec 2026</span>
-                </div>
-                <div class="experience-desc lang-zh">从零实现 LLM Coding Agent 的可验证闭环：在隔离工作区内完成代码检索、文件修改、测试执行与失败回滚；构建含真实仓库任务的 56 题分级 Benchmark，支持自动化评测与四策略同预算配对。基于 AI 生成任务管线（参考解变异注入、Jaccard 去重）扩充数据，并以固定口径评测 SFT、DPO、拒绝采样与 GRPO。结论：前三者均负向，仅放大工具调用而不落盘；GRPO 在修复奖励子进程解释器 bug 后单步 pass@1 达 0.643，但留出集由 0.743 降至 0.700，增益仅存在于训练题；recovery 以公开测试通过数下降为回滚条件，退化题回归 4/4。</div>
-                <div class="experience-desc lang-en hidden">Built a verifiable loop for an LLM coding agent: searching, editing and running tests in isolated workspaces with four strategies compared under identical budgets, plus a 56-task levelled benchmark (including real repo tasks) and an LLM task generator (reference-solution mutation, Jaccard dedup), with SFT / DPO / rejection sampling / GRPO evaluated under one fixed protocol. Findings: the first three are negative, inflating tool calls without writing files; after fixing a wrong-interpreter bug in the reward subprocess, GRPO reaches 0.643 single-step pass@1 but drops 0.743→0.700 on a held-out set — gains exist only on training tasks; recovery rolls back only when public-test passes drop, recovering regressions 4/4.</div>
-                <div class="project-links">
-                    <a href="https://github.com/CharleyFreshman/VARE" target="_blank"><i class="fab fa-github"></i> Code</a>
-                </div>
-            </div>
 
             <div class="experience-item">
                 <div class="experience-header">
